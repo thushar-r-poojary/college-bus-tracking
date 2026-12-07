@@ -1,44 +1,43 @@
-# Dependencies
-node_modules/
-
-# Environment / secrets
-.env
-.env.local
-*.env.local
-
-# Build outputs
-dist/
-build/
-out/
-*.tsbuildinfo
-
-# Backend
-backend/prisma/*.db
-backend/prisma/*.db-journal
-
-# React Native / Expo
-.expo/
-app/.expo/
-app/web-build/
-mobile-app/.expo/
-mobile-app/web-build/
-mobile-app/.metro-health-check*
-mobile-app/android/
-mobile-app/ios/
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-
 # Logs
+logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# OS / editor
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build output
+dist
+build
+.next
+out
+
+# Expo
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 .DS_Store
-Thumbs.db
-.idea/
-.vscode/

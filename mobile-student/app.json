@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "College Bus Tracker",
+    "slug": "college-bus-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.yourcollege.studenttracking",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAgAJCH4P9rhxJ5yFFtgQ-4idfnOXXUJ7M"
+        }
+      },
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fc9c4133-a817-41ab-ac98-8e3dc6c11201"
+      }
+    }
+  }
+}

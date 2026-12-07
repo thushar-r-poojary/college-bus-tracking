@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18582755557",
+    "project_id": "college-bus-tracking-5c2fc",
+    "storage_bucket": "college-bus-tracking-5c2fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18582755557:android:b541de80b3d1425c201c0c",
+        "android_client_info": {
+          "package_name": "com.yourcollege.bustracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgAJCH4P9rhxJ5yFFtgQ-4idfnOXXUJ7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
